@@ -1,0 +1,3011 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Summit Peak Roofing | Protecting What Matters Most</title>
+  <meta name="description" content="Summit Peak Roofing — licensed, insured roofing experts offering residential & commercial roofing, storm damage restoration, and free estimates." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+
+  <style>
+    /* =========================================
+       CSS CUSTOM PROPERTIES & RESET
+    ========================================= */
+    :root {
+      --navy:      #1E3A5F;
+      --navy-dark: #122540;
+      --navy-mid:  #254a7a;
+      --slate:     #4B5563;
+      --slate-light: #6B7280;
+      --orange:    #F97316;
+      --orange-dark:#d96010;
+      --white:     #FFFFFF;
+      --off-white: #F8FAFC;
+      --light-gray:#F1F5F9;
+      --border:    #E2E8F0;
+      --text:      #1a2535;
+      --text-muted:#64748B;
+
+      --font-head: 'Montserrat', sans-serif;
+      --font-body: 'Inter', sans-serif;
+
+      --shadow-sm: 0 1px 3px rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.06);
+      --shadow:    0 4px 16px rgba(0,0,0,.10);
+      --shadow-lg: 0 10px 40px rgba(0,0,0,.14);
+      --shadow-xl: 0 20px 60px rgba(0,0,0,.18);
+
+      --radius:    10px;
+      --radius-lg: 16px;
+      --transition: .25s cubic-bezier(.4,0,.2,1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; font-size: 16px; }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+    button { cursor: pointer; border: none; background: none; font-family: inherit; }
+
+    /* =========================================
+       TYPOGRAPHY HELPERS
+    ========================================= */
+    .section-eyebrow {
+      font-family: var(--font-head);
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--orange);
+      display: inline-block;
+      margin-bottom: .6rem;
+    }
+
+    h1,h2,h3,h4,h5 { font-family: var(--font-head); line-height: 1.2; }
+
+    .section-title {
+      font-size: clamp(1.75rem, 4vw, 2.6rem);
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .section-title.light { color: var(--white); }
+
+    .section-sub {
+      font-size: 1.05rem;
+      color: var(--slate);
+      max-width: 600px;
+      line-height: 1.7;
+    }
+
+    .section-sub.light { color: rgba(255,255,255,.78); }
+
+    .section-header { text-align: center; margin-bottom: 3.5rem; }
+    .section-header .section-sub { margin: .8rem auto 0; }
+
+    /* =========================================
+       BUTTONS
+    ========================================= */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      padding: .82rem 1.8rem;
+      border-radius: 6px;
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: .88rem;
+      letter-spacing: .03em;
+      transition: all var(--transition);
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--orange);
+      color: var(--white);
+      box-shadow: 0 4px 14px rgba(249,115,22,.38);
+    }
+    .btn-primary:hover {
+      background: var(--orange-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(249,115,22,.48);
+    }
+
+    .btn-outline-white {
+      background: transparent;
+      color: var(--white);
+      border: 2px solid rgba(255,255,255,.7);
+    }
+    .btn-outline-white:hover {
+      background: var(--white);
+      color: var(--navy);
+      border-color: var(--white);
+    }
+
+    .btn-navy {
+      background: var(--navy);
+      color: var(--white);
+      box-shadow: 0 4px 14px rgba(30,58,95,.3);
+    }
+    .btn-navy:hover {
+      background: var(--navy-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-lg { padding: 1rem 2.4rem; font-size: .95rem; }
+    .btn-sm { padding: .55rem 1.2rem; font-size: .82rem; }
+
+    /* =========================================
+       LAYOUT HELPERS
+    ========================================= */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .section-pad { padding: 5.5rem 0; }
+    .section-pad-sm { padding: 3.5rem 0; }
+    .bg-off { background: var(--off-white); }
+    .bg-navy { background: var(--navy); }
+    .bg-navy-dark { background: var(--navy-dark); }
+
+    /* Grid helpers */
+    .grid-2 { display: grid; grid-template-columns: repeat(2,1fr); gap: 2rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 2rem; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4,1fr); gap: 1.5rem; }
+
+    /* Divider accent */
+    .orange-bar {
+      display: block;
+      width: 52px;
+      height: 4px;
+      background: var(--orange);
+      border-radius: 2px;
+      margin: .9rem auto 0;
+    }
+
+    /* =========================================
+       TOP CONTACT BAR
+    ========================================= */
+    #top-bar {
+      background: var(--navy-dark);
+      padding: .55rem 0;
+      font-size: .8rem;
+      font-weight: 500;
+      color: rgba(255,255,255,.82);
+      z-index: 200;
+    }
+
+    #top-bar .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .top-bar-left {
+      display: flex;
+      align-items: center;
+      gap: .5rem;
+    }
+
+    .emergency-badge {
+      background: var(--orange);
+      color: var(--white);
+      font-size: .7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      padding: .18rem .55rem;
+      border-radius: 3px;
+      animation: pulse-badge 2.4s ease-in-out infinite;
+    }
+
+    @keyframes pulse-badge {
+      0%,100% { opacity:1; }
+      50%      { opacity:.7; }
+    }
+
+    .top-bar-right {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .top-bar-right a {
+      display: flex;
+      align-items: center;
+      gap: .38rem;
+      color: rgba(255,255,255,.82);
+      transition: color var(--transition);
+    }
+    .top-bar-right a:hover { color: var(--orange); }
+    .top-bar-right i { font-size: .78rem; }
+
+    /* =========================================
+       STICKY HEADER
+    ========================================= */
+    #header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--white);
+      box-shadow: 0 2px 12px rgba(0,0,0,.08);
+      transition: box-shadow var(--transition);
+    }
+
+    #header .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: .9rem;
+      padding-bottom: .9rem;
+      gap: 1rem;
+    }
+
+    /* Logo */
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+      flex-shrink: 0;
+    }
+
+    .logo-icon {
+      width: 42px;
+      height: 42px;
+      background: var(--navy);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--orange);
+      font-size: 1.25rem;
+    }
+
+    .logo-text {
+      font-family: var(--font-head);
+      line-height: 1.1;
+    }
+
+    .logo-name {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--navy);
+      display: block;
+    }
+
+    .logo-tagline {
+      font-size: .67rem;
+      font-weight: 500;
+      color: var(--slate-light);
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      display: block;
+    }
+
+    /* Nav */
+    nav { display: flex; align-items: center; gap: .2rem; }
+
+    nav a {
+      font-family: var(--font-head);
+      font-size: .82rem;
+      font-weight: 600;
+      color: var(--slate);
+      padding: .45rem .75rem;
+      border-radius: 5px;
+      transition: all var(--transition);
+    }
+    nav a:hover { color: var(--navy); background: var(--light-gray); }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+    }
+
+    .financing-link {
+      font-family: var(--font-head);
+      font-size: .78rem;
+      font-weight: 700;
+      color: var(--navy);
+      padding: .4rem .9rem;
+      border: 2px solid var(--navy);
+      border-radius: 5px;
+      transition: all var(--transition);
+    }
+    .financing-link:hover { background: var(--navy); color: var(--white); }
+
+    /* Hamburger */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      padding: .4rem;
+    }
+    .hamburger span {
+      width: 24px;
+      height: 2px;
+      background: var(--navy);
+      border-radius: 2px;
+      transition: all var(--transition);
+      display: block;
+    }
+    .hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(5px,5px); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(5px,-5px); }
+
+    /* Mobile drawer */
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      top: 0; right: 0;
+      width: 280px;
+      height: 100vh;
+      background: var(--navy);
+      z-index: 999;
+      padding: 5rem 2rem 2rem;
+      flex-direction: column;
+      gap: .5rem;
+      transform: translateX(100%);
+      transition: transform .35s ease;
+    }
+
+    .mobile-nav.open { transform: translateX(0); }
+
+    .mobile-nav-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,.5);
+      z-index: 998;
+    }
+    .mobile-nav-overlay.open { display: block; }
+
+    .mobile-nav a {
+      color: rgba(255,255,255,.82);
+      font-family: var(--font-head);
+      font-weight: 600;
+      font-size: .95rem;
+      padding: .7rem 1rem;
+      border-radius: 6px;
+      display: block;
+      transition: all var(--transition);
+    }
+    .mobile-nav a:hover { color: var(--white); background: rgba(255,255,255,.1); }
+
+    .close-mobile {
+      position: absolute;
+      top: 1.2rem; right: 1.2rem;
+      color: rgba(255,255,255,.7);
+      font-size: 1.4rem;
+      cursor: pointer;
+      padding: .3rem;
+    }
+
+    /* =========================================
+       HERO SECTION
+    ========================================= */
+    #hero {
+      position: relative;
+      min-height: 92vh;
+      display: flex;
+      align-items: center;
+      padding: 4rem 0 3rem;
+      background:
+        linear-gradient(135deg, rgba(18,37,64,.93) 0%, rgba(30,58,95,.82) 55%, rgba(18,37,64,.7) 100%),
+        url('https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: var(--white);
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 440px;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      background: rgba(249,115,22,.15);
+      border: 1px solid rgba(249,115,22,.4);
+      color: #ffa559;
+      padding: .4rem 1rem;
+      border-radius: 50px;
+      font-size: .78rem;
+      font-weight: 600;
+      font-family: var(--font-head);
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero-eyebrow i { color: var(--orange); font-size: .75rem; }
+
+    #hero h1 {
+      font-size: clamp(2.2rem, 5.5vw, 3.8rem);
+      font-weight: 900;
+      line-height: 1.1;
+      margin-bottom: 1rem;
+    }
+
+    #hero h1 span { color: var(--orange); }
+
+    .hero-sub {
+      font-size: 1.05rem;
+      color: rgba(255,255,255,.78);
+      margin-bottom: 1.5rem;
+      line-height: 1.7;
+      max-width: 520px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-phone {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+      background: rgba(249,115,22,.12);
+      border: 1px solid rgba(249,115,22,.35);
+      padding: .85rem 1.4rem;
+      border-radius: 8px;
+      margin-bottom: 1.5rem;
+      width: fit-content;
+    }
+
+    .hero-phone-icon {
+      width: 40px;
+      height: 40px;
+      background: var(--orange);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .95rem;
+      flex-shrink: 0;
+      animation: ring 2.8s ease-in-out infinite;
+    }
+
+    @keyframes ring {
+      0%,90%,100% { transform: rotate(0); }
+      92% { transform: rotate(-12deg); }
+      96% { transform: rotate(12deg); }
+    }
+
+    .hero-phone-text { line-height: 1.2; }
+    .hero-phone-text small { font-size: .72rem; color: rgba(255,255,255,.6); display: block; }
+    .hero-phone-text strong { font-family: var(--font-head); font-size: 1.2rem; font-weight: 800; letter-spacing: .02em; }
+
+    .trust-badges {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .trust-badge {
+      display: flex;
+      align-items: center;
+      gap: .45rem;
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.16);
+      padding: .5rem .9rem;
+      border-radius: 50px;
+      font-size: .78rem;
+      font-weight: 600;
+      font-family: var(--font-head);
+      color: rgba(255,255,255,.9);
+    }
+    .trust-badge i { color: var(--orange); font-size: .8rem; }
+
+    /* Hero form card */
+    .hero-form-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-xl);
+      color: var(--text);
+    }
+
+    .hero-form-card h3 {
+      font-family: var(--font-head);
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: .3rem;
+    }
+
+    .hero-form-card p {
+      font-size: .82rem;
+      color: var(--slate);
+      margin-bottom: 1.2rem;
+    }
+
+    .form-group { margin-bottom: .9rem; }
+
+    .form-group label {
+      display: block;
+      font-size: .78rem;
+      font-weight: 600;
+      color: var(--slate);
+      margin-bottom: .35rem;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: .72rem 1rem;
+      border: 1.5px solid var(--border);
+      border-radius: 6px;
+      font-family: var(--font-body);
+      font-size: .875rem;
+      color: var(--text);
+      background: var(--white);
+      transition: border-color var(--transition), box-shadow var(--transition);
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--orange);
+      box-shadow: 0 0 0 3px rgba(249,115,22,.12);
+    }
+
+    .form-group textarea { resize: vertical; min-height: 80px; }
+
+    .form-note {
+      display: flex;
+      align-items: center;
+      gap: .4rem;
+      font-size: .73rem;
+      color: var(--slate-light);
+      margin-top: .8rem;
+    }
+    .form-note i { color: #22c55e; }
+
+    /* Hero decorative elements — removed overlapping white triangle */
+    .hero-shape { display: none; }
+
+    /* Stats ribbon */
+    .stats-ribbon {
+      background: var(--orange);
+      padding: 1.5rem 0;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      text-align: center;
+    }
+
+    .stat-item {}
+
+    .stat-number {
+      font-family: var(--font-head);
+      font-size: 2.2rem;
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1;
+      display: block;
+    }
+
+    .stat-label {
+      font-size: .78rem;
+      font-weight: 600;
+      color: rgba(255,255,255,.82);
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      display: block;
+      margin-top: .25rem;
+    }
+
+    .stat-divider {
+      width: 1px;
+      background: rgba(255,255,255,.3);
+      margin: auto;
+    }
+
+    /* =========================================
+       SERVICES SECTION
+    ========================================= */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.75rem;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 2rem 1.75rem;
+      transition: all var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0;
+      width: 100%; height: 3px;
+      background: var(--orange);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform var(--transition);
+    }
+
+    .service-card:hover {
+      border-color: rgba(249,115,22,.3);
+      box-shadow: var(--shadow-lg);
+      transform: translateY(-4px);
+    }
+
+    .service-card:hover::before { transform: scaleX(1); }
+
+    .service-icon {
+      width: 56px;
+      height: 56px;
+      background: rgba(30,58,95,.06);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      color: var(--navy);
+      margin-bottom: 1.2rem;
+      transition: all var(--transition);
+    }
+
+    .service-card:hover .service-icon {
+      background: var(--orange);
+      color: var(--white);
+    }
+
+    .service-card h3 {
+      font-family: var(--font-head);
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: .6rem;
+    }
+
+    .service-card p {
+      font-size: .875rem;
+      color: var(--slate);
+      line-height: 1.65;
+      margin-bottom: 1.2rem;
+    }
+
+    .learn-more {
+      font-family: var(--font-head);
+      font-size: .8rem;
+      font-weight: 700;
+      color: var(--orange);
+      display: inline-flex;
+      align-items: center;
+      gap: .35rem;
+      transition: gap var(--transition);
+    }
+    .learn-more:hover { gap: .6rem; }
+
+    /* =========================================
+       WHY CHOOSE US
+    ========================================= */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+
+    .why-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      display: flex;
+      gap: 1.1rem;
+      align-items: flex-start;
+      box-shadow: var(--shadow-sm);
+      border: 1.5px solid var(--border);
+      transition: all var(--transition);
+    }
+
+    .why-card:hover {
+      border-color: var(--orange);
+      box-shadow: var(--shadow);
+    }
+
+    .why-icon {
+      width: 48px;
+      height: 48px;
+      background: linear-gradient(135deg, var(--navy), var(--navy-mid));
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .why-text h4 {
+      font-family: var(--font-head);
+      font-size: .95rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: .4rem;
+    }
+
+    .why-text p { font-size: .83rem; color: var(--slate); line-height: 1.6; }
+
+    /* =========================================
+       PROJECT SHOWCASE
+    ========================================= */
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .project-card {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      position: relative;
+      aspect-ratio: 4/3;
+      cursor: pointer;
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .5s ease;
+    }
+
+    .project-card:hover img { transform: scale(1.07); }
+
+    .project-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(18,37,64,.88) 0%, transparent 55%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 1.4rem;
+      opacity: 0;
+      transition: opacity var(--transition);
+    }
+
+    .project-card:hover .project-overlay { opacity: 1; }
+
+    .project-tag {
+      font-family: var(--font-head);
+      font-size: .72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      color: var(--orange);
+      margin-bottom: .3rem;
+    }
+
+    .project-overlay h4 {
+      font-family: var(--font-head);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--white);
+    }
+
+    .project-overlay p { font-size: .8rem; color: rgba(255,255,255,.75); margin-top: .25rem; }
+
+    /* Before/After slider */
+    .ba-slider-wrap {
+      grid-column: span 2;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      position: relative;
+      aspect-ratio: 16/9;
+    }
+
+    .ba-slider {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      user-select: none;
+    }
+
+    .ba-slider img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .ba-after { clip-path: inset(0 50% 0 0); }
+
+    .ba-handle {
+      position: absolute;
+      top: 0; bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 3px;
+      background: var(--white);
+      cursor: ew-resize;
+      z-index: 10;
+    }
+
+    .ba-handle::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 40px; height: 40px;
+      background: var(--white);
+      border-radius: 50%;
+      box-shadow: var(--shadow);
+    }
+
+    .ba-handle::after {
+      content: '\2194';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: var(--navy);
+      font-size: 1rem;
+      font-weight: 900;
+      z-index: 1;
+      line-height: 40px;
+      width: 40px;
+      text-align: center;
+    }
+
+    .ba-label {
+      position: absolute;
+      top: 1rem;
+      font-family: var(--font-head);
+      font-size: .72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      padding: .3rem .8rem;
+      border-radius: 3px;
+      z-index: 5;
+    }
+
+    .ba-label.before { left: 1rem; background: rgba(0,0,0,.55); color: var(--white); }
+    .ba-label.after  { right: 1rem; background: var(--orange); color: var(--white); }
+
+    /* =========================================
+       PROCESS SECTION
+    ========================================= */
+    .process-track {
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .process-track::before {
+      content: '';
+      position: absolute;
+      top: 28px;
+      left: 5%;
+      right: 5%;
+      height: 2px;
+      background: linear-gradient(90deg, var(--orange), var(--navy));
+      z-index: 0;
+    }
+
+    .process-step {
+      flex: 1;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .step-circle {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: var(--white);
+      border: 3px solid var(--orange);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1rem;
+      font-family: var(--font-head);
+      font-weight: 900;
+      font-size: 1.1rem;
+      color: var(--orange);
+      box-shadow: var(--shadow);
+      transition: all var(--transition);
+    }
+
+    .process-step:hover .step-circle {
+      background: var(--orange);
+      color: var(--white);
+      transform: scale(1.1);
+    }
+
+    .process-step h4 {
+      font-family: var(--font-head);
+      font-size: .9rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: .4rem;
+    }
+
+    .process-step p { font-size: .8rem; color: var(--slate); line-height: 1.5; }
+
+    /* =========================================
+       TESTIMONIALS
+    ========================================= */
+    .testimonials-wrap {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .testimonials-track {
+      display: flex;
+      gap: 1.75rem;
+      transition: transform .45s cubic-bezier(.4,0,.2,1);
+    }
+
+    .testimonial-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow);
+      border: 1.5px solid var(--border);
+      flex: 0 0 calc(33.333% - 1.2rem);
+      transition: box-shadow var(--transition);
+    }
+
+    .testimonial-card:hover { box-shadow: var(--shadow-lg); }
+
+    .stars {
+      color: #f59e0b;
+      font-size: .85rem;
+      margin-bottom: .9rem;
+      letter-spacing: .05em;
+    }
+
+    .testimonial-text {
+      font-size: .9rem;
+      color: var(--slate);
+      line-height: 1.7;
+      font-style: italic;
+      margin-bottom: 1.2rem;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: .85rem;
+    }
+
+    .author-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--orange);
+    }
+
+    .author-name {
+      font-family: var(--font-head);
+      font-size: .88rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .author-location {
+      font-size: .76rem;
+      color: var(--slate-light);
+      display: flex;
+      align-items: center;
+      gap: .25rem;
+      margin-top: .15rem;
+    }
+
+    .carousel-controls {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .carousel-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--white);
+      border: 2px solid var(--border);
+      color: var(--navy);
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all var(--transition);
+    }
+    .carousel-btn:hover { background: var(--orange); border-color: var(--orange); color: var(--white); }
+
+    .carousel-dots { display: flex; gap: .5rem; }
+    .dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--border);
+      transition: all var(--transition);
+      cursor: pointer;
+    }
+    .dot.active { background: var(--orange); width: 20px; border-radius: 4px; }
+
+    /* =========================================
+       SERVICE AREA
+    ========================================= */
+    .area-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .area-map {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      min-height: 320px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .area-map::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 30% 40%, rgba(249,115,22,.15) 0%, transparent 60%),
+        radial-gradient(circle at 70% 70%, rgba(249,115,22,.1) 0%, transparent 50%);
+    }
+
+    .area-map-icon {
+      font-size: 5rem;
+      color: rgba(249,115,22,.3);
+      position: absolute;
+    }
+
+    .area-pin {
+      position: absolute;
+      font-size: .7rem;
+      font-family: var(--font-head);
+      font-weight: 700;
+      color: var(--white);
+      background: var(--orange);
+      padding: .3rem .65rem;
+      border-radius: 50px;
+      display: flex;
+      align-items: center;
+      gap: .3rem;
+      white-space: nowrap;
+      box-shadow: var(--shadow);
+    }
+    .area-pin i { font-size: .65rem; }
+
+    .area-cities {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .75rem;
+      margin-top: 1.5rem;
+    }
+
+    .city-chip {
+      background: var(--light-gray);
+      border: 1.5px solid var(--border);
+      padding: .45rem 1rem;
+      border-radius: 50px;
+      font-family: var(--font-head);
+      font-size: .8rem;
+      font-weight: 600;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: .35rem;
+      transition: all var(--transition);
+    }
+
+    .city-chip:hover { background: var(--navy); color: var(--white); border-color: var(--navy); }
+    .city-chip i { color: var(--orange); font-size: .7rem; }
+
+    /* =========================================
+       FINANCING
+    ========================================= */
+    .financing-section {
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .financing-section::before {
+      content: '';
+      position: absolute;
+      top: -100px; right: -100px;
+      width: 400px; height: 400px;
+      border-radius: 50%;
+      background: rgba(249,115,22,.08);
+    }
+
+    .financing-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .financing-features { display: grid; gap: 1rem; margin-top: 1.5rem; }
+
+    .financing-feature {
+      display: flex;
+      gap: .85rem;
+      align-items: flex-start;
+    }
+
+    .financing-feature-icon {
+      width: 36px;
+      height: 36px;
+      background: rgba(249,115,22,.15);
+      border: 1px solid rgba(249,115,22,.3);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--orange);
+      font-size: .85rem;
+      flex-shrink: 0;
+    }
+
+    .financing-feature h4 {
+      font-family: var(--font-head);
+      font-size: .9rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: .2rem;
+    }
+
+    .financing-feature p { font-size: .8rem; color: rgba(255,255,255,.6); }
+
+    .financing-card {
+      background: rgba(255,255,255,.06);
+      border: 1.5px solid rgba(255,255,255,.14);
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+      text-align: center;
+      backdrop-filter: blur(10px);
+    }
+
+    .financing-card-icon {
+      width: 72px;
+      height: 72px;
+      background: var(--orange);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      color: var(--white);
+      margin: 0 auto 1.5rem;
+    }
+
+    .financing-card h3 {
+      font-family: var(--font-head);
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: .5rem;
+    }
+
+    .financing-card p { color: rgba(255,255,255,.7); margin-bottom: 1.5rem; font-size: .9rem; }
+
+    .rate-badge {
+      display: inline-block;
+      background: rgba(249,115,22,.18);
+      border: 1px solid rgba(249,115,22,.4);
+      color: #ffa559;
+      font-family: var(--font-head);
+      font-size: .75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      padding: .3rem .8rem;
+      border-radius: 50px;
+      margin-bottom: 1.5rem;
+    }
+
+    /* =========================================
+       CERTIFICATIONS
+    ========================================= */
+    .certs-grid {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .cert-badge {
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem 2rem;
+      text-align: center;
+      transition: all var(--transition);
+      min-width: 160px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .cert-badge:hover { border-color: var(--orange); box-shadow: var(--shadow); transform: translateY(-3px); }
+
+    .cert-icon {
+      font-size: 2.2rem;
+      color: var(--navy);
+      margin-bottom: .75rem;
+    }
+
+    .cert-badge h4 {
+      font-family: var(--font-head);
+      font-size: .82rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.3;
+    }
+
+    .cert-badge p { font-size: .72rem; color: var(--slate-light); margin-top: .25rem; }
+
+    /* =========================================
+       FREE ESTIMATE FORM
+    ========================================= */
+    .estimate-section {
+      background:
+        linear-gradient(to bottom, rgba(18,37,64,.96), rgba(18,37,64,.96)),
+        url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    }
+
+    .estimate-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .estimate-left h2 { color: var(--white); }
+    .estimate-left .section-eyebrow { color: var(--orange); }
+
+    .estimate-benefits {
+      margin-top: 2rem;
+      display: grid;
+      gap: .85rem;
+    }
+
+    .estimate-benefit {
+      display: flex;
+      gap: .75rem;
+      align-items: center;
+    }
+
+    .estimate-benefit i {
+      color: var(--orange);
+      font-size: .9rem;
+      width: 20px;
+      flex-shrink: 0;
+    }
+
+    .estimate-benefit span {
+      font-size: .9rem;
+      color: rgba(255,255,255,.82);
+    }
+
+    .estimate-form-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+      box-shadow: var(--shadow-xl);
+    }
+
+    .estimate-form-card h3 {
+      font-family: var(--font-head);
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: .4rem;
+    }
+
+    .estimate-form-card .sub {
+      font-size: .83rem;
+      color: var(--slate);
+      margin-bottom: 1.5rem;
+    }
+
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; }
+
+    /* =========================================
+       FAQ
+    ========================================= */
+    .faq-grid { max-width: 800px; margin: 0 auto; }
+
+    .faq-item {
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      margin-bottom: .75rem;
+      overflow: hidden;
+      transition: border-color var(--transition);
+    }
+
+    .faq-item.open { border-color: var(--orange); }
+
+    .faq-question {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.1rem 1.4rem;
+      background: var(--white);
+      text-align: left;
+      font-family: var(--font-head);
+      font-size: .92rem;
+      font-weight: 700;
+      color: var(--navy);
+      gap: 1rem;
+      transition: background var(--transition);
+    }
+
+    .faq-item.open .faq-question { background: rgba(249,115,22,.04); }
+
+    .faq-question i {
+      color: var(--orange);
+      font-size: .85rem;
+      flex-shrink: 0;
+      transition: transform var(--transition);
+    }
+
+    .faq-item.open .faq-question i { transform: rotate(180deg); }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .35s ease;
+    }
+
+    .faq-item.open .faq-answer { max-height: 300px; }
+
+    .faq-answer-inner {
+      padding: 0 1.4rem 1.2rem;
+      font-size: .88rem;
+      color: var(--slate);
+      line-height: 1.7;
+    }
+
+    /* =========================================
+       FINAL CTA
+    ========================================= */
+    .final-cta {
+      background:
+        linear-gradient(to right, rgba(18,37,64,.97) 0%, rgba(30,58,95,.92) 100%),
+        url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      text-align: center;
+      padding: 6rem 0;
+    }
+
+    .final-cta h2 {
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      font-weight: 900;
+      color: var(--white);
+      max-width: 700px;
+      margin: 0 auto 1rem;
+    }
+
+    .final-cta h2 span { color: var(--orange); }
+    .final-cta p { color: rgba(255,255,255,.72); max-width: 500px; margin: 0 auto 2rem; }
+
+    .final-cta-actions {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+
+    .emergency-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      background: rgba(249,115,22,.12);
+      border: 1px solid rgba(249,115,22,.35);
+      color: rgba(255,255,255,.85);
+      padding: .65rem 1.4rem;
+      border-radius: 50px;
+      font-family: var(--font-head);
+      font-size: .85rem;
+      font-weight: 600;
+    }
+    .emergency-pill i { color: var(--orange); }
+
+    /* =========================================
+       FOOTER
+    ========================================= */
+    footer {
+      background: var(--navy-dark);
+      color: rgba(255,255,255,.7);
+      padding: 4rem 0 0;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 2.5rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid rgba(255,255,255,.1);
+    }
+
+    .footer-brand .logo { margin-bottom: 1rem; }
+    .footer-brand .logo-name { color: var(--white); }
+    .footer-brand .logo-icon { background: rgba(255,255,255,.1); }
+
+    .footer-desc {
+      font-size: .84rem;
+      line-height: 1.7;
+      margin-bottom: 1.2rem;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: .6rem;
+    }
+
+    .social-btn {
+      width: 36px; height: 36px;
+      background: rgba(255,255,255,.08);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,.7);
+      font-size: .85rem;
+      transition: all var(--transition);
+    }
+    .social-btn:hover { background: var(--orange); color: var(--white); }
+
+    .footer-col h4 {
+      font-family: var(--font-head);
+      font-size: .85rem;
+      font-weight: 700;
+      color: var(--white);
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      margin-bottom: 1rem;
+    }
+
+    .footer-links { display: grid; gap: .5rem; }
+
+    .footer-links a {
+      font-size: .84rem;
+      color: rgba(255,255,255,.6);
+      transition: color var(--transition);
+      display: flex;
+      align-items: center;
+      gap: .4rem;
+    }
+    .footer-links a:hover { color: var(--orange); }
+    .footer-links a i { font-size: .65rem; opacity: .5; }
+
+    .footer-contact-item {
+      display: flex;
+      gap: .75rem;
+      align-items: flex-start;
+      margin-bottom: .85rem;
+    }
+
+    .footer-contact-item i {
+      color: var(--orange);
+      font-size: .85rem;
+      margin-top: .18rem;
+      flex-shrink: 0;
+    }
+
+    .footer-contact-item a,
+    .footer-contact-item span {
+      font-size: .84rem;
+      color: rgba(255,255,255,.65);
+      line-height: 1.5;
+    }
+    .footer-contact-item a:hover { color: var(--orange); }
+
+    .footer-bottom {
+      padding: 1.5rem 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-bottom p { font-size: .78rem; color: rgba(255,255,255,.45); }
+
+    .footer-bottom-links {
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    .footer-bottom-links a {
+      font-size: .78rem;
+      color: rgba(255,255,255,.45);
+      transition: color var(--transition);
+    }
+    .footer-bottom-links a:hover { color: var(--orange); }
+
+    /* =========================================
+       FLOATING ELEMENTS
+    ========================================= */
+    .float-call {
+      position: fixed;
+      bottom: 6rem;
+      right: 1.5rem;
+      z-index: 80;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: .5rem;
+    }
+
+    .float-btn {
+      display: flex;
+      align-items: center;
+      gap: .6rem;
+      padding: .75rem 1.2rem;
+      border-radius: 50px;
+      font-family: var(--font-head);
+      font-size: .82rem;
+      font-weight: 700;
+      box-shadow: var(--shadow-lg);
+      transition: all var(--transition);
+      cursor: pointer;
+      border: none;
+    }
+
+    .float-call-btn {
+      background: var(--orange);
+      color: var(--white);
+    }
+    .float-call-btn:hover { background: var(--orange-dark); transform: scale(1.04); }
+
+    .float-estimate-btn {
+      background: var(--navy);
+      color: var(--white);
+    }
+    .float-estimate-btn:hover { background: var(--navy-dark); transform: scale(1.04); }
+
+    .float-icon {
+      width: 32px; height: 32px;
+      background: rgba(255,255,255,.2);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .85rem;
+    }
+
+    /* =========================================
+       SCROLL ANIMATIONS
+    ========================================= */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity .6s ease, transform .6s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(-28px);
+      transition: opacity .6s ease, transform .6s ease;
+    }
+    .reveal-left.visible { opacity: 1; transform: translateX(0); }
+
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(28px);
+      transition: opacity .6s ease, transform .6s ease;
+    }
+    .reveal-right.visible { opacity: 1; transform: translateX(0); }
+
+    /* Stagger delays */
+    .delay-1 { transition-delay: .1s; }
+    .delay-2 { transition-delay: .2s; }
+    .delay-3 { transition-delay: .3s; }
+    .delay-4 { transition-delay: .4s; }
+    .delay-5 { transition-delay: .5s; }
+
+    /* =========================================
+       RESPONSIVE
+    ========================================= */
+    @media (max-width: 1024px) {
+      nav, .financing-link { display: none; }
+      .hamburger { display: flex; }
+      .mobile-nav { display: flex; }
+
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero-form-card { display: none; }
+
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .why-grid { grid-template-columns: repeat(2, 1fr); }
+      .project-grid { grid-template-columns: 1fr 1fr; }
+      .ba-slider-wrap { grid-column: span 2; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .financing-grid { grid-template-columns: 1fr; gap: 2rem; }
+      .estimate-grid { grid-template-columns: 1fr; }
+      .area-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      .section-pad { padding: 3.5rem 0; }
+      .services-grid { grid-template-columns: 1fr; }
+      .why-grid { grid-template-columns: 1fr; }
+      .project-grid { grid-template-columns: 1fr; }
+      .ba-slider-wrap { grid-column: auto; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .testimonial-card { flex: 0 0 calc(100% - 0rem); }
+      .process-track { flex-direction: column; }
+      .process-track::before { display: none; }
+      .top-bar-right { display: none; }
+      .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .float-call { bottom: 5rem; right: 1rem; }
+      .float-btn span { display: none; }
+      .float-btn { padding: .75rem; }
+      .float-icon { width: 28px; height: 28px; }
+    }
+
+    @media (max-width: 480px) {
+      .hero-actions { flex-direction: column; }
+      .trust-badges { flex-direction: column; }
+      .certs-grid { flex-direction: column; align-items: center; }
+    }
+
+    /* Reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+
+    /* Focus visible */
+    :focus-visible {
+      outline: 2px solid var(--orange);
+      outline-offset: 2px;
+    }
+
+    /* =========================================
+       MISC
+    ========================================= */
+    .text-orange { color: var(--orange); }
+    .text-center { text-align: center; }
+    .mt-1 { margin-top: 1rem; }
+    .mt-2 { margin-top: 2rem; }
+    .mb-1 { margin-bottom: 1rem; }
+  </style>
+</head>
+<body>
+
+  <!-- =========================================
+       TOP CONTACT BAR
+  ========================================= -->
+  <div id="top-bar" role="banner">
+    <div class="container">
+      <div class="top-bar-left">
+        <span class="emergency-badge">24/7 Emergency</span>
+        <span>Roofing Services Available Now — Storm Damage Specialists</span>
+      </div>
+      <div class="top-bar-right">
+        <a href="tel:+15559876543"><i class="fas fa-phone"></i> (555) 987-6543</a>
+        <a href="mailto:info@summitpeakroofing.com"><i class="fas fa-envelope"></i> info@summitpeakroofing.com</a>
+        <a href="#areas"><i class="fas fa-map-marker-alt"></i> Serving 30+ Cities</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================
+       STICKY HEADER
+  ========================================= -->
+  <header id="header" role="navigation">
+    <div class="container">
+
+      <!-- Logo -->
+      <a href="#" class="logo" aria-label="Summit Peak Roofing Home">
+        <div class="logo-icon" aria-hidden="true">
+          <i class="fas fa-mountain"></i>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">Summit Peak Roofing</span>
+          <span class="logo-tagline">Protecting What Matters Most</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#process">Process</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#areas">Areas</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <a href="#financing" class="financing-link">Financing Available</a>
+        <a href="#estimate" class="btn btn-primary btn-sm">
+          <i class="fas fa-clipboard-check" aria-hidden="true"></i> Get Free Estimate
+        </a>
+        <!-- Hamburger (mobile) -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav-overlay" id="nav-overlay" aria-hidden="true"></div>
+
+  <!-- Mobile Drawer -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+    <button class="close-mobile" id="close-mobile" aria-label="Close menu">
+      <i class="fas fa-times"></i>
+    </button>
+    <a href="#services">Services</a>
+    <a href="#projects">Our Projects</a>
+    <a href="#process">Our Process</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#areas">Service Areas</a>
+    <a href="#financing">Financing</a>
+    <a href="#faq">FAQ</a>
+    <div style="margin-top:1rem; display:flex; flex-direction:column; gap:.6rem;">
+      <a href="tel:+15559876543" class="btn btn-outline-white" style="justify-content:center;">
+        <i class="fas fa-phone"></i> (555) 987-6543
+      </a>
+      <a href="#estimate" class="btn btn-primary" style="justify-content:center;">
+        <i class="fas fa-clipboard-check"></i> Free Estimate
+      </a>
+    </div>
+  </nav>
+
+  <!-- =========================================
+       HERO SECTION
+  ========================================= -->
+  <section id="hero" aria-label="Hero">
+    <div class="container">
+      <div class="hero-grid">
+
+        <!-- Left content -->
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <i class="fas fa-shield-halved"></i>
+            Licensed &amp; Manufacturer Certified
+          </div>
+
+          <h1>Your Trusted <span>Roofing</span> Experts, Built to Last</h1>
+
+          <p class="hero-sub">
+            Summit Peak Roofing delivers superior residential and commercial roofing services with a commitment to craftsmanship, honest pricing, and lasting results. Your home deserves nothing less.
+          </p>
+
+          <div class="hero-phone">
+            <div class="hero-phone-icon" aria-hidden="true">
+              <i class="fas fa-phone" style="transform:rotate(15deg);"></i>
+            </div>
+            <div class="hero-phone-text">
+              <small>Emergency &amp; Free Estimates</small>
+              <strong><a href="tel:+15559876543" style="color:inherit;">(555) 987-6543</a></strong>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#estimate" class="btn btn-primary btn-lg">
+              <i class="fas fa-search" aria-hidden="true"></i> Free Roof Inspection
+            </a>
+            <a href="tel:+15559876543" class="btn btn-outline-white btn-lg">
+              <i class="fas fa-phone" aria-hidden="true"></i> Call Now
+            </a>
+          </div>
+
+          <div class="trust-badges" role="list">
+            <div class="trust-badge" role="listitem">
+              <i class="fas fa-certificate" aria-hidden="true"></i> Licensed &amp; Insured
+            </div>
+            <div class="trust-badge" role="listitem">
+              <i class="fas fa-star" aria-hidden="true"></i> 5-Star Reviews
+            </div>
+            <div class="trust-badge" role="listitem">
+              <i class="fas fa-medal" aria-hidden="true"></i> Manufacturer Certified
+            </div>
+          </div>
+        </div>
+
+        <!-- Right form card (desktop) -->
+        <div class="hero-form-card" aria-label="Quick estimate form">
+          <h3>Get Your Free Estimate</h3>
+          <p>No commitment. Response within 2 hours.</p>
+          <form id="hero-form" novalidate>
+            <div class="form-group">
+              <label for="h-name">Full Name</label>
+              <input type="text" id="h-name" placeholder="John Homeowner" required />
+            </div>
+            <div class="form-group">
+              <label for="h-phone">Phone Number</label>
+              <input type="tel" id="h-phone" placeholder="(555) 000-0000" required />
+            </div>
+            <div class="form-group">
+              <label for="h-service">Service Needed</label>
+              <select id="h-service" required>
+                <option value="">Select a service...</option>
+                <option>Roof Replacement</option>
+                <option>Roof Repair</option>
+                <option>Storm Damage Restoration</option>
+                <option>Commercial Roofing</option>
+                <option>Roof Inspection</option>
+                <option>Gutter Installation</option>
+                <option>Siding Installation</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="h-address">Property Address</label>
+              <input type="text" id="h-address" placeholder="123 Main St, Your City" required />
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+              <i class="fas fa-paper-plane" aria-hidden="true"></i> Request Free Estimate
+            </button>
+          </form>
+          <p class="form-note"><i class="fas fa-lock" aria-hidden="true"></i> 100% confidential. No spam, ever.</p>
+        </div>
+
+      </div><!-- /hero-grid -->
+    </div>
+    <div class="hero-shape" aria-hidden="true"></div>
+  </section>
+
+  <!-- =========================================
+       STATS RIBBON
+  ========================================= -->
+  <div class="stats-ribbon" aria-label="Company statistics">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <span class="stat-number" data-target="1800">0</span>
+          <span class="stat-label">Roofs Completed</span>
+        </div>
+        <div class="stat-item reveal delay-1">
+          <span class="stat-number" data-target="18">0</span>
+          <span class="stat-label">Years of Experience</span>
+        </div>
+        <div class="stat-item reveal delay-2">
+          <span class="stat-number" data-target="99">0</span>
+          <span class="stat-label">% Customer Satisfaction</span>
+        </div>
+        <div class="stat-item reveal delay-3">
+          <span class="stat-number" data-target="30">0</span>
+          <span class="stat-label">Cities Served</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================
+       SERVICES SECTION
+  ========================================= -->
+  <section id="services" class="section-pad bg-off" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">What We Do</span>
+        <h2 class="section-title" id="services-title">Complete Roofing Solutions</h2>
+        <span class="orange-bar" aria-hidden="true"></span>
+        <p class="section-sub">From emergency repairs to full replacements, we handle every aspect of your roofing needs with precision and care.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card reveal delay-1" tabindex="0">
+          <div class="service-icon" aria-hidden="true"><i class="fas fa-house-chimney"></i></div>
+          <h3>Roof Replacement</h3>
+          <p>Complete re-roofing with premium materials. We remove the old roof, inspect the deck, and install a durable new system backed by manufacturer warranties.</p>
+          <a href="#estimate" class="learn-more">Get an Estimate <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card reveal delay-2" tabindex="0">
+          <div class="service-icon" aria-hidden="true"><i class="fas fa-wrench"></i></div>
+          <h3>Roof Repairs</h3>
+          <p>Fast, reliable repair of leaks, missing shingles, damaged flashing, and sagging areas. We identify the root cause and fix it right the first time.</p>
+          <a href="#estimate" class="learn-more">Get an Estimate <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card reveal delay-3" tabindex="0">
+          <div class="service-icon" aria-hidden="true"><i class="fas fa-cloud-bolt"></i></div>
+          <h3>Storm Damage Restoration</h3>
+          <p>Hail, wind, and storm damage experts. We document damage, work directly with your insurance company, and restore your roof quickly.</p>
+          <a href="#estimate" class="learn-more">Get an Estimate <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card reveal delay-1" tabindex="0">
+          <div class="service-icon" aria-hidden="true"><i class="fas fa-building"></i></div>
+          <h3>Commercial Roofing</h3>
+          <p>Flat roofs, TPO, EPDM, modified bitumen — we install and maintain commercial roofing systems for businesses and property managers.</p>
+          <a href="#estimate" class="learn-more">Get an Estimate <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card reveal delay-2" tabindex="0">
+          <div class="service-icon" aria-hidden="true"><i class="fas fa-magnifying-glass"></i></div>
+          <h3>Roof Inspections</h3>
+          <p>Comprehensive visual and thermal inspections to assess roof condition, identify hidden damage, and provide a detailed written report.</p>
+          <a href="#estimate" class="learn-more">Schedule Inspection <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card reveal delay-3" tabindex="0">
+          <div class="service-icon" aria-hidden="true"><i class="fas fa-droplet"></i></div>
+          <h3>Gutter &amp; Siding Services</h3>
+          <p>Seamless gutter installation, cleaning, and gutter guard systems. James Hardie and vinyl siding installation and repairs.</p>
+          <a href="#estimate" class="learn-more">Get an Estimate <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       WHY CHOOSE US
+  ========================================= -->
+  <section id="why" class="section-pad" aria-labelledby="why-title">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Why Summit Peak</span>
+        <h2 class="section-title" id="why-title">The Difference Is In the Details</h2>
+        <span class="orange-bar" aria-hidden="true"></span>
+        <p class="section-sub">We don't just install roofs. We build relationships with homeowners who trust us to protect their most valuable investment.</p>
+      </div>
+
+      <div class="why-grid">
+
+        <div class="why-card reveal delay-1">
+          <div class="why-icon" aria-hidden="true"><i class="fas fa-certificate"></i></div>
+          <div class="why-text">
+            <h4>Licensed &amp; Fully Insured</h4>
+            <p>Fully licensed in all states we operate. $2M liability and workers' comp coverage on every job.</p>
+          </div>
+        </div>
+
+        <div class="why-card reveal delay-2">
+          <div class="why-icon" aria-hidden="true"><i class="fas fa-users"></i></div>
+          <div class="why-text">
+            <h4>18+ Years of Experience</h4>
+            <p>Seasoned crews with deep expertise in all roofing types, from asphalt shingles to standing seam metal.</p>
+          </div>
+        </div>
+
+        <div class="why-card reveal delay-3">
+          <div class="why-icon" aria-hidden="true"><i class="fas fa-hand-holding-dollar"></i></div>
+          <div class="why-text">
+            <h4>Transparent, Honest Pricing</h4>
+            <p>No hidden fees, no surprise change orders. Detailed written estimates before a single nail is driven.</p>
+          </div>
+        </div>
+
+        <div class="why-card reveal delay-1">
+          <div class="why-icon" aria-hidden="true"><i class="fas fa-shield-halved"></i></div>
+          <div class="why-text">
+            <h4>Industry-Leading Warranties</h4>
+            <p>Up to 50-year manufacturer warranties plus our own 10-year labor guarantee on every installation.</p>
+          </div>
+        </div>
+
+        <div class="why-card reveal delay-2">
+          <div class="why-icon" aria-hidden="true"><i class="fas fa-bolt"></i></div>
+          <div class="why-text">
+            <h4>Rapid Emergency Response</h4>
+            <p>24/7 emergency tarping and leak protection. We're on-site within hours when severe weather strikes.</p>
+          </div>
+        </div>
+
+        <div class="why-card reveal delay-3">
+          <div class="why-icon" aria-hidden="true"><i class="fas fa-star"></i></div>
+          <div class="why-text">
+            <h4>Premium Roofing Materials</h4>
+            <p>Preferred installer of GAF, CertainTeed, and Owens Corning — the most trusted brands in roofing.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       PROJECT SHOWCASE
+  ========================================= -->
+  <section id="projects" class="section-pad bg-off" aria-labelledby="projects-title">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Our Work</span>
+        <h2 class="section-title" id="projects-title">Recent Projects</h2>
+        <span class="orange-bar" aria-hidden="true"></span>
+        <p class="section-sub">Real roofs, real results. Hover over each project to see the details.</p>
+      </div>
+
+      <div class="project-grid">
+
+        <!-- Before/After Slider -->
+        <div class="ba-slider-wrap reveal">
+          <div class="ba-slider" id="ba-slider" aria-label="Before and after roof replacement comparison">
+            <span class="ba-label before">Before</span>
+            <span class="ba-label after">After</span>
+            <!-- Before image -->
+            <img
+              src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=900&q=80"
+              alt="Before: worn residential roof with damaged shingles"
+              class="ba-before"
+            />
+            <!-- After image (clipped) -->
+            <img
+              src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80"
+              alt="After: new GAF Timberline HDZ roof installation"
+              class="ba-after"
+              id="ba-after"
+            />
+            <div class="ba-handle" id="ba-handle" role="slider" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-label="Before/after comparison slider" tabindex="0"></div>
+          </div>
+        </div>
+
+        <!-- Project cards -->
+        <div class="project-card reveal delay-2">
+          <img
+            src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=600&q=80"
+            alt="Residential roof replacement with architectural shingles"
+            loading="lazy"
+          />
+          <div class="project-overlay">
+            <span class="project-tag">Residential</span>
+            <h4>Architectural Shingle Replacement</h4>
+            <p>Oakwood, TX — GAF Timberline HDZ, 42 squares</p>
+          </div>
+        </div>
+
+        <div class="project-card reveal delay-1">
+          <img
+            src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=600&q=80"
+            alt="Commercial flat roof installation"
+            loading="lazy"
+          />
+          <div class="project-overlay">
+            <span class="project-tag">Commercial</span>
+            <h4>TPO Flat Roof System</h4>
+            <p>Downtown Office Complex — 12,000 sq ft</p>
+          </div>
+        </div>
+
+        <div class="project-card reveal delay-2">
+          <img
+            src="https://images.unsplash.com/photo-1605146769289-440113cc3d00?auto=format&fit=crop&w=600&q=80"
+            alt="Storm damage restoration project"
+            loading="lazy"
+          />
+          <div class="project-overlay">
+            <span class="project-tag">Storm Restoration</span>
+            <h4>Hail Damage Full Replacement</h4>
+            <p>Lakewood Estates — Insurance Claim Approved</p>
+          </div>
+        </div>
+
+        <div class="project-card reveal delay-3">
+          <img
+            src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=600&q=80"
+            alt="Metal roof installation on modern home"
+            loading="lazy"
+          />
+          <div class="project-overlay">
+            <span class="project-tag">Premium Metal</span>
+            <h4>Standing Seam Metal Roof</h4>
+            <p>Highland Park — 50-year warranty, charcoal finish</p>
+          </div>
+        </div>
+
+      </div><!-- /project-grid -->
+    </div>
+  </section>
+
+  <!-- =========================================
+       PROCESS SECTION
+  ========================================= -->
+  <section id="process" class="section-pad" aria-labelledby="process-title">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">How It Works</span>
+        <h2 class="section-title" id="process-title">Your Roof, Our Process</h2>
+        <span class="orange-bar" aria-hidden="true"></span>
+        <p class="section-sub">Simple, transparent, and stress-free from first call to final inspection.</p>
+      </div>
+
+      <div class="process-track" role="list">
+
+        <div class="process-step reveal delay-1" role="listitem">
+          <div class="step-circle" aria-hidden="true">1</div>
+          <h4>Schedule Inspection</h4>
+          <p>Book a free roof inspection at a time that works for you. We show up on time.</p>
+        </div>
+
+        <div class="process-step reveal delay-2" role="listitem">
+          <div class="step-circle" aria-hidden="true">2</div>
+          <h4>Receive Estimate</h4>
+          <p>You get a detailed written estimate with material options and no hidden costs.</p>
+        </div>
+
+        <div class="process-step reveal delay-3" role="listitem">
+          <div class="step-circle" aria-hidden="true">3</div>
+          <h4>Approve Proposal</h4>
+          <p>Review, ask questions, and sign only when you're fully confident. No pressure.</p>
+        </div>
+
+        <div class="process-step reveal delay-4" role="listitem">
+          <div class="step-circle" aria-hidden="true">4</div>
+          <h4>Expert Installation</h4>
+          <p>Our certified crew completes the work efficiently, cleanly, and to code.</p>
+        </div>
+
+        <div class="process-step reveal delay-5" role="listitem">
+          <div class="step-circle" aria-hidden="true">5</div>
+          <h4>Enjoy Peace of Mind</h4>
+          <p>Final walkthrough, warranty paperwork, and ongoing support — we're always here.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       TESTIMONIALS SECTION
+  ========================================= -->
+  <section id="testimonials" class="section-pad bg-off" aria-labelledby="testimonials-title">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Real Reviews</span>
+        <h2 class="section-title" id="testimonials-title">What Homeowners Say</h2>
+        <span class="orange-bar" aria-hidden="true"></span>
+        <p class="section-sub">Don't just take our word for it. Here's what our neighbors are saying.</p>
+      </div>
+
+      <div class="testimonials-wrap" aria-live="polite">
+        <div class="testimonials-track" id="testimonials-track">
+
+          <div class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-text">"Summit Peak replaced our 20-year-old roof in two days. The crew was professional, cleaned up perfectly, and the results look amazing. Our insurance adjuster was impressed by how thoroughly they documented the storm damage."</p>
+            <div class="testimonial-author">
+              <img src="https://i.pravatar.cc/100?img=47" alt="Jennifer M. profile photo" class="author-avatar" loading="lazy" />
+              <div>
+                <div class="author-name">Jennifer M.</div>
+                <div class="author-location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Oakwood, TX</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-text">"They found a leak that two other roofers missed. Honest assessment, fair price, fixed in one morning. I've recommended Summit Peak to four of my neighbors already. Exceptional company."</p>
+            <div class="testimonial-author">
+              <img src="https://i.pravatar.cc/100?img=12" alt="Robert T. profile photo" class="author-avatar" loading="lazy" />
+              <div>
+                <div class="author-name">Robert T.</div>
+                <div class="author-location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Cedar Hills, TX</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-text">"As a property manager with 12 units, I need contractors I can trust. Summit Peak is the only roofer I call. Competitive pricing, quality workmanship, and they always show up when they say they will."</p>
+            <div class="testimonial-author">
+              <img src="https://i.pravatar.cc/100?img=25" alt="Maria L. profile photo" class="author-avatar" loading="lazy" />
+              <div>
+                <div class="author-name">Maria L.</div>
+                <div class="author-location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Riverside, TX</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-text">"After the hailstorm, Summit Peak handled everything — filed the insurance claim, met with the adjuster, ordered materials, and completed the roof ahead of schedule. Zero stress for us."</p>
+            <div class="testimonial-author">
+              <img src="https://i.pravatar.cc/100?img=33" alt="David K. profile photo" class="author-avatar" loading="lazy" />
+              <div>
+                <div class="author-name">David K.</div>
+                <div class="author-location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Lakewood, TX</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-text">"The standing seam metal roof they installed is stunning. It transformed the look of our home and we're expecting significant savings on our energy bills. Worth every penny — true craftsmen."</p>
+            <div class="testimonial-author">
+              <img src="https://i.pravatar.cc/100?img=44" alt="Sarah W. profile photo" class="author-avatar" loading="lazy" />
+              <div>
+                <div class="author-name">Sarah W.</div>
+                <div class="author-location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Highland Park, TX</div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /track -->
+      </div>
+
+      <div class="carousel-controls" aria-label="Testimonial navigation">
+        <button class="carousel-btn" id="prev-btn" aria-label="Previous testimonials">
+          <i class="fas fa-chevron-left" aria-hidden="true"></i>
+        </button>
+        <div class="carousel-dots" id="carousel-dots" role="tablist" aria-label="Testimonial pages">
+          <div class="dot active" role="tab" aria-selected="true" aria-label="Page 1"></div>
+          <div class="dot" role="tab" aria-selected="false" aria-label="Page 2"></div>
+          <div class="dot" role="tab" aria-selected="false" aria-label="Page 3"></div>
+        </div>
+        <button class="carousel-btn" id="next-btn" aria-label="Next testimonials">
+          <i class="fas fa-chevron-right" aria-hidden="true"></i>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================
+       SERVICE AREA SECTION
+  ========================================= -->
+  <section id="areas" class="section-pad" aria-labelledby="areas-title">
+    <div class="container">
+      <div class="area-grid">
+
+        <div class="reveal-left">
+          <span class="section-eyebrow">Service Coverage</span>
+          <h2 class="section-title" id="areas-title">Proudly Serving Your Community</h2>
+          <span class="orange-bar" style="margin: .8rem 0 0;" aria-hidden="true"></span>
+          <p class="section-sub" style="margin-top:1rem;">
+            Summit Peak Roofing operates across the greater metro area and surrounding communities. Local knowledge, local crews, local commitment.
+          </p>
+
+          <div class="area-cities" style="margin-top:1.5rem;" role="list" aria-label="Cities we serve">
+            <span class="city-chip" role="listitem"><i class="fas fa-map-pin" aria-hidden="true"></i>Oakwood</span>
+            <span class="city-chip" role="listitem"><i class="fas fa-map-pin" aria-hidden="true"></i>Cedar Hills</span>
+            <span class="city-chip" role="listitem"><i class="fas fa-map-pin" aria-hidden="true"></i>Riverside</span>
+            <span class="city-chip" role="listitem"><i class="fas fa-map-pin" aria-hidden="true"></i>Lakewood</span>
+            <span class="city-chip" role="listitem"><i class="fas fa-map-pin" aria-hidden="true"></i>Highland Park</span>
+            <span class="city-chip" role="listitem"><i class="fas fa-map-pin" aria-hidden="true"></i>Mapleton</span>
+            <span class="city-chip" role="listitem"><i class="fas fa-map-pin" aria-hidden="true"></i>Westbrook</span>
+            <span class="city-chip" role="listitem"><i class="fas fa-map-pin" aria-hidden="true"></i>Elmwood</span>
+            <span class="city-chip" role="listitem"><i class="fas fa-map-pin" aria-hidden="true"></i>Fairview</span>
+            <span class="city-chip" role="listitem"><i class="fas fa-map-pin" aria-hidden="true"></i>Northgate</span>
+            <span class="city-chip" role="listitem"><i class="fas fa-map-pin" aria-hidden="true"></i>Sunridge</span>
+            <span class="city-chip" role="listitem"><i class="fas fa-map-pin" aria-hidden="true"></i>+ 20 More</span>
+          </div>
+
+          <div style="margin-top:1.8rem;">
+            <a href="#estimate" class="btn btn-primary">
+              <i class="fas fa-map-marker-alt" aria-hidden="true"></i> Check If We Serve Your Area
+            </a>
+          </div>
+        </div>
+
+        <!-- Stylized map visual -->
+        <div class="area-map reveal-right" aria-hidden="true">
+          <i class="fas fa-map-marked-alt area-map-icon"></i>
+          <div class="area-pin" style="top:25%; left:20%;">
+            <i class="fas fa-map-pin"></i> Oakwood
+          </div>
+          <div class="area-pin" style="top:45%; left:50%; transform:translateX(-50%);">
+            <i class="fas fa-map-pin"></i> Cedar Hills HQ
+          </div>
+          <div class="area-pin" style="top:62%; right:18%;">
+            <i class="fas fa-map-pin"></i> Riverside
+          </div>
+          <div class="area-pin" style="bottom:22%; left:30%;">
+            <i class="fas fa-map-pin"></i> Lakewood
+          </div>
+          <div style="position:relative; z-index:2; text-align:center;">
+            <p style="font-family:var(--font-head); font-size:.75rem; font-weight:600; text-transform:uppercase; letter-spacing:.1em; color:rgba(255,255,255,.4); margin-top:1.5rem;">Service Area Map</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       FINANCING SECTION
+  ========================================= -->
+  <section id="financing" class="section-pad financing-section" aria-labelledby="financing-title">
+    <div class="container">
+      <div class="financing-grid">
+
+        <div class="reveal-left">
+          <span class="section-eyebrow">Financing &amp; Insurance</span>
+          <h2 class="section-title light" id="financing-title">Don't Let Budget Stop You From Protecting Your Home</h2>
+          <span class="orange-bar" style="margin:.8rem 0 0;" aria-hidden="true"></span>
+
+          <div class="financing-features">
+
+            <div class="financing-feature">
+              <div class="financing-feature-icon" aria-hidden="true"><i class="fas fa-percent"></i></div>
+              <div>
+                <h4>0% Interest Financing Available</h4>
+                <p>Flexible payment plans through our lending partners. Get approved in minutes.</p>
+              </div>
+            </div>
+
+            <div class="financing-feature">
+              <div class="financing-feature-icon" aria-hidden="true"><i class="fas fa-file-invoice-dollar"></i></div>
+              <div>
+                <h4>Insurance Claim Experts</h4>
+                <p>We work with all major insurance companies and help you get maximum claim value.</p>
+              </div>
+            </div>
+
+            <div class="financing-feature">
+              <div class="financing-feature-icon" aria-hidden="true"><i class="fas fa-calendar-check"></i></div>
+              <div>
+                <h4>No Payment Until Completion</h4>
+                <p>We don't ask for full payment until you're 100% satisfied with the results.</p>
+              </div>
+            </div>
+
+            <div class="financing-feature">
+              <div class="financing-feature-icon" aria-hidden="true"><i class="fas fa-handshake"></i></div>
+              <div>
+                <h4>Storm Damage? We Handle It</h4>
+                <p>From inspection through final payout — we manage the entire claims process for you.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="financing-card reveal-right">
+          <div class="financing-card-icon" aria-hidden="true">
+            <i class="fas fa-dollar-sign"></i>
+          </div>
+          <span class="rate-badge">Approved in Minutes</span>
+          <h3>Flexible Financing Plans</h3>
+          <p>Low monthly payments, competitive rates, and options for every credit profile. Get the roof your home deserves today.</p>
+          <a href="#estimate" class="btn btn-primary btn-lg" style="width:100%; justify-content:center;">
+            <i class="fas fa-hand-holding-dollar" aria-hidden="true"></i> Explore Financing Options
+          </a>
+          <p style="font-size:.75rem; color:rgba(255,255,255,.4); margin-top:1rem;">Subject to credit approval. Terms and conditions apply.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       CERTIFICATIONS SECTION
+  ========================================= -->
+  <section id="certifications" class="section-pad-sm bg-off" aria-labelledby="certs-title">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Our Credentials</span>
+        <h2 class="section-title" id="certs-title">Trusted, Certified, Accredited</h2>
+        <span class="orange-bar" aria-hidden="true"></span>
+      </div>
+
+      <div class="certs-grid" role="list">
+
+        <div class="cert-badge reveal delay-1" role="listitem">
+          <div class="cert-icon" aria-hidden="true"><i class="fas fa-certificate"></i></div>
+          <h4>State Licensed Contractor</h4>
+          <p>License #RC-48291</p>
+        </div>
+
+        <div class="cert-badge reveal delay-2" role="listitem">
+          <div class="cert-icon" aria-hidden="true"><i class="fas fa-medal"></i></div>
+          <h4>GAF Master Elite® Installer</h4>
+          <p>Top 2% of roofers nationally</p>
+        </div>
+
+        <div class="cert-badge reveal delay-3" role="listitem">
+          <div class="cert-icon" aria-hidden="true"><i class="fas fa-star"></i></div>
+          <h4>BBB A+ Accredited</h4>
+          <p>18 years zero complaints</p>
+        </div>
+
+        <div class="cert-badge reveal delay-4" role="listitem">
+          <div class="cert-icon" aria-hidden="true"><i class="fas fa-shield-halved"></i></div>
+          <h4>CertainTeed SELECT ShingleMaster</h4>
+          <p>Manufacturer certified</p>
+        </div>
+
+        <div class="cert-badge reveal delay-5" role="listitem">
+          <div class="cert-icon" aria-hidden="true"><i class="fas fa-hard-hat"></i></div>
+          <h4>OSHA Safety Certified</h4>
+          <p>Every crew, every job</p>
+        </div>
+
+        <div class="cert-badge reveal delay-1" role="listitem">
+          <div class="cert-icon" aria-hidden="true"><i class="fas fa-recycle"></i></div>
+          <h4>Owens Corning Preferred</h4>
+          <p>Preferred Contractor status</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       FREE ESTIMATE FORM SECTION
+  ========================================= -->
+  <section id="estimate" class="section-pad estimate-section" aria-labelledby="estimate-title">
+    <div class="container">
+      <div class="estimate-grid">
+
+        <div class="estimate-left reveal-left">
+          <span class="section-eyebrow">Free Estimate</span>
+          <h2 class="section-title" id="estimate-title">Start With a Free Roof Inspection</h2>
+          <span class="orange-bar" style="margin:.8rem 0 0; margin-left:0;" aria-hidden="true"></span>
+          <p class="section-sub light" style="margin-top:1.2rem;">
+            No obligation, no pressure. Our certified inspectors evaluate your roof and give you an honest assessment — whether you need repairs, a full replacement, or just peace of mind.
+          </p>
+
+          <div class="estimate-benefits">
+            <div class="estimate-benefit"><i class="fas fa-check-circle" aria-hidden="true"></i><span>100% Free, No Obligation</span></div>
+            <div class="estimate-benefit"><i class="fas fa-check-circle" aria-hidden="true"></i><span>Detailed written report provided</span></div>
+            <div class="estimate-benefit"><i class="fas fa-check-circle" aria-hidden="true"></i><span>Insurance claim assistance included</span></div>
+            <div class="estimate-benefit"><i class="fas fa-check-circle" aria-hidden="true"></i><span>Same-day or next-day appointments</span></div>
+            <div class="estimate-benefit"><i class="fas fa-check-circle" aria-hidden="true"></i><span>Fully licensed & insured professionals</span></div>
+          </div>
+
+          <div style="margin-top:2rem; display:flex; align-items:center; gap:.75rem;">
+            <a href="tel:+15559876543" class="btn btn-primary btn-lg">
+              <i class="fas fa-phone" aria-hidden="true"></i> (555) 987-6543
+            </a>
+            <span style="color:rgba(255,255,255,.5); font-size:.85rem;">or fill the form →</span>
+          </div>
+        </div>
+
+        <!-- Lead Form -->
+        <div class="estimate-form-card reveal-right">
+          <h3>Request Your Free Estimate</h3>
+          <p class="sub">We'll contact you within 2 hours during business hours.</p>
+
+          <form id="estimate-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="e-first">First Name *</label>
+                <input type="text" id="e-first" placeholder="John" required />
+              </div>
+              <div class="form-group">
+                <label for="e-last">Last Name *</label>
+                <input type="text" id="e-last" placeholder="Smith" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="e-email">Email Address *</label>
+                <input type="email" id="e-email" placeholder="john@email.com" required />
+              </div>
+              <div class="form-group">
+                <label for="e-phone">Phone Number *</label>
+                <input type="tel" id="e-phone" placeholder="(555) 000-0000" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="e-service">Service Needed *</label>
+              <select id="e-service" required>
+                <option value="">Select a service...</option>
+                <option>Roof Replacement</option>
+                <option>Roof Repair</option>
+                <option>Storm Damage Restoration</option>
+                <option>Commercial Roofing</option>
+                <option>Roof Inspection</option>
+                <option>Gutter Installation</option>
+                <option>Siding Installation</option>
+                <option>Insurance Claim Help</option>
+                <option>Not Sure — Need Inspection</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="e-address">Property Address *</label>
+              <input type="text" id="e-address" placeholder="123 Main Street, Your City, TX" required />
+            </div>
+            <div class="form-group">
+              <label for="e-message">Additional Details</label>
+              <textarea id="e-message" placeholder="Describe any visible damage, recent storms, age of roof, or questions you have..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">
+              <i class="fas fa-paper-plane" aria-hidden="true"></i> Request Free Estimate
+            </button>
+          </form>
+
+          <p class="form-note" style="justify-content:center; margin-top:1rem;">
+            <i class="fas fa-lock" aria-hidden="true"></i>
+            Your information is secure. We never sell or share your data.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       FAQ SECTION
+  ========================================= -->
+  <section id="faq" class="section-pad" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Common Questions</span>
+        <h2 class="section-title" id="faq-title">Frequently Asked Questions</h2>
+        <span class="orange-bar" aria-hidden="true"></span>
+      </div>
+
+      <div class="faq-grid">
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            How much does a new roof cost?
+            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              Roof replacement costs vary based on size, pitch, material choice, and location. Asphalt shingle roofs typically range from $8,000–$18,000 for an average home, while premium materials like metal or slate run higher. We provide free, detailed estimates so you know the exact cost before committing to anything.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Does my homeowner's insurance cover roof damage?
+            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              Most homeowner's insurance policies cover storm, hail, and wind damage — but not age-related wear. We'll inspect your roof, document all damage with photos, and help you file a claim. Our team has helped hundreds of homeowners get full replacement coverage approved. We meet with adjusters on your behalf.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            How long does a typical roof last?
+            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              Standard 3-tab shingles last 15–20 years. Architectural (dimensional) shingles last 25–30 years. Premium impact-resistant shingles can last 30–50 years. Metal roofs often last 40–70 years. Proper installation, ventilation, and maintenance significantly extend any roof's lifespan. We'll give you an honest assessment of your roof's remaining life.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Do you offer 24/7 emergency roofing services?
+            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              Yes. We offer 24/7 emergency tarping and temporary repair services for storm damage, fallen trees, and active leaks. Call (555) 987-6543 any time — day or night. We'll dispatch a crew to protect your home as quickly as possible to prevent further water damage.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            What does the roof inspection process involve?
+            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              Our inspections cover shingles, flashing, gutters, vents, soffits, fascia, and attic (if accessible). We inspect for storm damage, missing granules, cracked or curling shingles, damaged flashing, and improper ventilation. You receive a written report with photos within 24 hours. The inspection is 100% free with no obligation.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            What warranties do you provide?
+            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              Summit Peak provides a 10-year workmanship warranty on all installations, in addition to the manufacturer's material warranty. As a GAF Master Elite Contractor, we can offer the GAF Golden Pledge warranty — the strongest protection in the roofing industry, covering both materials and labor for up to 25 years.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       FINAL CTA SECTION
+  ========================================= -->
+  <section class="final-cta" aria-labelledby="final-cta-title">
+    <div class="container">
+      <h2 id="final-cta-title">
+        Protect Your Home With <span>Expert</span><br>Roofing Solutions
+      </h2>
+      <p>Schedule a free, no-obligation inspection today. Our team is ready to assess your roof and give you an honest answer.</p>
+
+      <div class="final-cta-actions">
+        <a href="#estimate" class="btn btn-primary btn-lg">
+          <i class="fas fa-search" aria-hidden="true"></i> Schedule Free Inspection
+        </a>
+        <a href="tel:+15559876543" class="btn btn-outline-white btn-lg">
+          <i class="fas fa-phone" aria-hidden="true"></i> Call Us Now
+        </a>
+      </div>
+
+      <div class="emergency-pill" role="note">
+        <i class="fas fa-bolt" aria-hidden="true"></i>
+        24/7 Emergency Line: <strong><a href="tel:+15559876543" style="color:inherit; margin-left:.3rem;">(555) 987-6543</a></strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       FOOTER
+  ========================================= -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <div class="logo" style="margin-bottom:1rem;">
+            <div class="logo-icon" aria-hidden="true"><i class="fas fa-mountain"></i></div>
+            <div class="logo-text">
+              <span class="logo-name" style="color:#fff;">Summit Peak Roofing</span>
+              <span class="logo-tagline">Protecting What Matters Most</span>
+            </div>
+          </div>
+          <p class="footer-desc">
+            Licensed, insured, and locally trusted for over 18 years. We bring craftsmanship and integrity to every roofing project — big or small.
+          </p>
+          <div class="footer-social" aria-label="Social media links">
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="#" class="social-btn" aria-label="Google"><i class="fab fa-google" aria-hidden="true"></i></a>
+            <a href="#" class="social-btn" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#services"><i class="fas fa-chevron-right" aria-hidden="true"></i> Services</a></li>
+            <li><a href="#projects"><i class="fas fa-chevron-right" aria-hidden="true"></i> Our Projects</a></li>
+            <li><a href="#process"><i class="fas fa-chevron-right" aria-hidden="true"></i> Our Process</a></li>
+            <li><a href="#testimonials"><i class="fas fa-chevron-right" aria-hidden="true"></i> Reviews</a></li>
+            <li><a href="#financing"><i class="fas fa-chevron-right" aria-hidden="true"></i> Financing</a></li>
+            <li><a href="#faq"><i class="fas fa-chevron-right" aria-hidden="true"></i> FAQ</a></li>
+            <li><a href="#estimate"><i class="fas fa-chevron-right" aria-hidden="true"></i> Free Estimate</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#estimate"><i class="fas fa-chevron-right" aria-hidden="true"></i> Residential Roofing</a></li>
+            <li><a href="#estimate"><i class="fas fa-chevron-right" aria-hidden="true"></i> Commercial Roofing</a></li>
+            <li><a href="#estimate"><i class="fas fa-chevron-right" aria-hidden="true"></i> Roof Repair</a></li>
+            <li><a href="#estimate"><i class="fas fa-chevron-right" aria-hidden="true"></i> Storm Restoration</a></li>
+            <li><a href="#estimate"><i class="fas fa-chevron-right" aria-hidden="true"></i> Roof Inspections</a></li>
+            <li><a href="#estimate"><i class="fas fa-chevron-right" aria-hidden="true"></i> Gutter Services</a></li>
+            <li><a href="#estimate"><i class="fas fa-chevron-right" aria-hidden="true"></i> Siding Installation</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone" aria-hidden="true"></i>
+            <a href="tel:+15559876543">(555) 987-6543</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope" aria-hidden="true"></i>
+            <a href="mailto:info@summitpeakroofing.com">info@summitpeakroofing.com</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+            <span>1248 Summit Drive, Cedar Hills, TX 75201</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-clock" aria-hidden="true"></i>
+            <span>Mon–Fri: 7am–7pm<br>Sat: 8am–5pm<br>24/7 Emergency Line</span>
+          </div>
+        </div>
+
+      </div><!-- /footer-grid -->
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Summit Peak Roofing. All rights reserved. License #RC-48291. &nbsp;·&nbsp; Designed by <a href="https://sammiedigital.vercel.app/" target="_blank" rel="noopener noreferrer" style="color:var(--orange); font-weight:600;">SammieDigital</a></p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- =========================================
+       FLOATING CALL/ESTIMATE BUTTONS
+  ========================================= -->
+  <div class="float-call" aria-label="Quick contact buttons">
+    <a href="#estimate" class="float-btn float-estimate-btn">
+      <div class="float-icon" aria-hidden="true"><i class="fas fa-clipboard-check"></i></div>
+      <span>Free Estimate</span>
+    </a>
+    <a href="tel:+15559876543" class="float-btn float-call-btn" aria-label="Call Summit Peak Roofing">
+      <div class="float-icon" aria-hidden="true"><i class="fas fa-phone"></i></div>
+      <span>Call Now</span>
+    </a>
+  </div>
+
+  <!-- =========================================
+       JAVASCRIPT
+  ========================================= -->
+  <script>
+    // =========================================
+    // Mobile Navigation
+    // =========================================
+    const hamburger  = document.getElementById('hamburger');
+    const mobileNav  = document.getElementById('mobile-nav');
+    const navOverlay = document.getElementById('nav-overlay');
+    const closeMobile = document.getElementById('close-mobile');
+
+    function openMobileNav() {
+      mobileNav.classList.add('open');
+      navOverlay.classList.add('open');
+      hamburger.classList.add('open');
+      hamburger.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMobileNav() {
+      mobileNav.classList.remove('open');
+      navOverlay.classList.remove('open');
+      hamburger.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+
+    hamburger.addEventListener('click', openMobileNav);
+    closeMobile.addEventListener('click', closeMobileNav);
+    navOverlay.addEventListener('click', closeMobileNav);
+
+    // Close on nav link click
+    mobileNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', closeMobileNav);
+    });
+
+    // =========================================
+    // Scroll Reveal
+    // =========================================
+    const revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    revealEls.forEach(el => revealObserver.observe(el));
+
+    // =========================================
+    // Animated Counters
+    // =========================================
+    const counters = document.querySelectorAll('.stat-number[data-target]');
+
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el     = entry.target;
+        const target = parseInt(el.dataset.target, 10);
+        const suffix = el.dataset.suffix || '';
+        const duration = 1800;
+        const step   = Math.ceil(duration / target);
+        let current  = 0;
+
+        const timer = setInterval(() => {
+          current += Math.ceil(target / 60);
+          if (current >= target) {
+            current = target;
+            clearInterval(timer);
+          }
+          el.textContent = current.toLocaleString() + suffix;
+        }, duration / 60);
+
+        counterObserver.unobserve(el);
+      });
+    }, { threshold: 0.5 });
+
+    counters.forEach(c => counterObserver.observe(c));
+
+    // =========================================
+    // Before/After Slider
+    // =========================================
+    const baSlider = document.getElementById('ba-slider');
+    const baAfter  = document.getElementById('ba-after');
+    const baHandle = document.getElementById('ba-handle');
+
+    if (baSlider && baAfter && baHandle) {
+      let isDragging = false;
+
+      function updateSlider(x) {
+        const rect = baSlider.getBoundingClientRect();
+        let pct = ((x - rect.left) / rect.width) * 100;
+        pct = Math.max(5, Math.min(95, pct));
+        baAfter.style.clipPath = `inset(0 ${100 - pct}% 0 0)`;
+        baHandle.style.left = pct + '%';
+        baHandle.setAttribute('aria-valuenow', Math.round(pct));
+      }
+
+      baHandle.addEventListener('mousedown', () => isDragging = true);
+      document.addEventListener('mousemove', (e) => { if (isDragging) updateSlider(e.clientX); });
+      document.addEventListener('mouseup', () => isDragging = false);
+
+      baHandle.addEventListener('touchstart', (e) => { isDragging = true; e.preventDefault(); }, { passive: false });
+      document.addEventListener('touchmove', (e) => { if (isDragging) updateSlider(e.touches[0].clientX); });
+      document.addEventListener('touchend', () => isDragging = false);
+
+      // Keyboard support
+      baHandle.addEventListener('keydown', (e) => {
+        const currentPct = parseFloat(baHandle.style.left) || 50;
+        if (e.key === 'ArrowRight') updateSlider(baSlider.getBoundingClientRect().left + (currentPct + 5) / 100 * baSlider.getBoundingClientRect().width);
+        if (e.key === 'ArrowLeft')  updateSlider(baSlider.getBoundingClientRect().left + (currentPct - 5) / 100 * baSlider.getBoundingClientRect().width);
+      });
+    }
+
+    // =========================================
+    // Testimonials Carousel
+    // =========================================
+    const track  = document.getElementById('testimonials-track');
+    const dots   = document.querySelectorAll('#carousel-dots .dot');
+    const prevBtn = document.getElementById('prev-btn');
+    const nextBtn = document.getElementById('next-btn');
+
+    if (track) {
+      let current = 0;
+      const cards  = track.querySelectorAll('.testimonial-card');
+      const perView = window.innerWidth < 768 ? 1 : window.innerWidth < 1024 ? 2 : 3;
+      const maxIdx  = Math.ceil(cards.length / perView) - 1;
+
+      function goTo(idx) {
+        current = Math.max(0, Math.min(idx, maxIdx));
+        const offset = current * (100 / perView) * perView / 1;
+        // Simple translate by card widths
+        const cardW = track.querySelector('.testimonial-card').offsetWidth + 28; // gap approx
+        track.style.transform = `translateX(-${current * cardW * perView}px)`;
+        dots.forEach((d, i) => {
+          d.classList.toggle('active', i === current);
+          d.setAttribute('aria-selected', i === current);
+        });
+      }
+
+      prevBtn && prevBtn.addEventListener('click', () => goTo(current - 1));
+      nextBtn && nextBtn.addEventListener('click', () => goTo(current + 1));
+      dots.forEach((d, i) => d.addEventListener('click', () => goTo(i)));
+
+      // Auto-advance
+      let autoplay = setInterval(() => goTo((current + 1) > maxIdx ? 0 : current + 1), 5000);
+      track.addEventListener('mouseenter', () => clearInterval(autoplay));
+      track.addEventListener('mouseleave', () => {
+        autoplay = setInterval(() => goTo((current + 1) > maxIdx ? 0 : current + 1), 5000);
+      });
+    }
+
+    // =========================================
+    // FAQ Accordion
+    // =========================================
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item   = btn.closest('.faq-item');
+        const isOpen = item.classList.contains('open');
+
+        // Close all
+        document.querySelectorAll('.faq-item').forEach(i => {
+          i.classList.remove('open');
+          i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+        });
+
+        // Toggle clicked
+        if (!isOpen) {
+          item.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // =========================================
+    // Form Submissions (demo)
+    // =========================================
+    ['hero-form', 'estimate-form'].forEach(id => {
+      const form = document.getElementById(id);
+      if (!form) return;
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const btn = form.querySelector('button[type="submit"]');
+        const orig = btn.innerHTML;
+        btn.innerHTML = '<i class="fas fa-check"></i> Submitted! We\'ll call you shortly.';
+        btn.style.background = '#22c55e';
+        btn.disabled = true;
+        setTimeout(() => {
+          btn.innerHTML = orig;
+          btn.style.background = '';
+          btn.disabled = false;
+          form.reset();
+        }, 5000);
+      });
+    });
+
+    // =========================================
+    // Sticky header shadow on scroll
+    // =========================================
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 10) {
+        header.style.boxShadow = '0 4px 20px rgba(0,0,0,.12)';
+      } else {
+        header.style.boxShadow = '0 2px 12px rgba(0,0,0,.08)';
+      }
+    }, { passive: true });
+
+  </script>
+
+</body>
+</html>
